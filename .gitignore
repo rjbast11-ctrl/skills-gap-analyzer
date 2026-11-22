@@ -221,3 +221,5 @@ __marimo__/
 .env
 *.db
 usajobs_sample.json
+.venv/
+.DS_Store
