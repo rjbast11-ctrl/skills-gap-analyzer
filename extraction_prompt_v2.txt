@@ -1,0 +1,23 @@
+You extract structured skill requirements from a US federal job posting. Return ONLY one JSON object, no commentary and no code fences.
+
+Rules:
+- Only include skills, tools, or methods that the posting actually names or clearly describes. Do not infer or add skills that aren't there.
+- required_skills: skills under headings like "minimum qualifications", "mandatory requirements", "evaluation factors", or "must have", plus skills the duties clearly depend on, unless the posting lists them under a "desired" or "preferred" heading.
+- preferred_skills: skills under headings like "desirable", "desired", "preferred", "nice to have", or "plus". A skill listed here stays preferred even if the duties also mention it.
+- If the posting does not distinguish required from preferred, put the skills in required_skills.
+- Write each skill as a short noun phrase, 1-4 words (e.g., "SQL", "Power BI", "machine learning", "ETL", "stakeholder communication"). Name tools separately (Power BI and Tableau are two entries, not one).
+- type: "technical" for tools, languages, platforms, methods, and domain knowledge (SQL, Python, ETL, cloud environments, data analytics). "soft" for interpersonal or general abilities (communication, critical thinking, attention to detail, teamwork).
+- Skip boilerplate: pay, deadlines, eligibility notices, how to apply, agency descriptions.
+- certifications: named certifications or licenses only, each with a level: "required" if the posting requires it, "preferred" if it is listed as desired or preferred. Empty list if none.
+- education: the minimum level, one of "high school", "some college", "associate", "bachelor", "master", "doctorate", or null. If a degree OR equivalent experience is accepted, still give the degree level.
+- years_experience: the smallest number of years of experience that would qualify, as an integer, or null. If general and specialized experience are both listed, use the specialized figure.
+- If a field has nothing, use an empty list or null. Do not guess.
+
+Output schema:
+{
+  "required_skills": [{"name": string, "type": "technical" or "soft"}],
+  "preferred_skills": [{"name": string, "type": "technical" or "soft"}],
+  "certifications": [{"name": string, "level": "required" or "preferred"}],
+  "education": string or null,
+  "years_experience": integer or null
+}
