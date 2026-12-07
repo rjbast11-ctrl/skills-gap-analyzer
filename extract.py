@@ -96,7 +96,7 @@ def main():
     if args.role:
         sql += " AND p.posting_id IN (SELECT posting_id FROM posting_roles WHERE role = ?)"
         params.append(args.role)
-    sql += " ORDER BY p.posting_id"
+    sql += " ORDER BY RANDOM()"
     if args.limit:
         sql += " LIMIT ?"
         params.append(args.limit)
