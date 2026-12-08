@@ -1,4 +1,4 @@
-Career Skills-Gap Analyzer
+#Career Skills-Gap Analyzer
 
 A Python pipeline that collects federal job postings from USAJOBS, uses a large language model (LLM) to extract the skills each posting asks for, normalizes the skill names, and produces a gap report for a target role. This is a graduate software engineering capstone project (CS-650).
 
