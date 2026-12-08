@@ -1,0 +1,39 @@
+SKILLS GAP REPORT  role: IT specialist, title contains it specialist or information technology or cybersecurity
+Postings analyzed: 101   Skill type: technical   Minimum postings per skill: 3
+Your skills recognized: 3 of 3 typed
+
+  #  Skill                                  Postings  Share  Required  Status
+------------------------------------------------------------------------------
+  1  cost benefit analysis                        18    18%        18  GAP
+  2  technical documentation                      16    16%        16  GAP
+  3  project planning                             13    13%        13  GAP
+  4  troubleshooting                              13    13%        13  GAP
+  5  feasibility studies                          12    12%        12  GAP
+  6  project controls                             11    11%        11  GAP
+  7  risk management framework                    11    11%        11  GAP
+  8  configuration management                     10    10%        10  GAP
+  9  cybersecurity                                10    10%         8  GAP
+ 10  risk assessment                              10    10%        10  GAP
+ 11  systems integration                          10    10%        10  GAP
+ 12  enterprise architecture                       9     9%         9  GAP
+ 13  technical competence                          9     9%         9  GAP
+ 14  incident response                             8     8%         8  GAP
+ 15  information assurance                         8     8%         7  GAP
+ 16  program management                            8     8%         8  GAP
+ 17  systems analysis                              8     8%         8  GAP
+ 18  information security                          7     7%         7  GAP
+ 19  system administration                         7     7%         7  GAP
+ 20  user training                                 7     7%         7  GAP
+ 21  cybersecurity compliance                      6     6%         6  GAP
+ 22  hardware troubleshooting                      6     6%         6  GAP
+ 23  network troubleshooting                       6     6%         6  GAP
+ 24  operating systems                             6     6%         6  GAP
+ 25  risk management                               6     6%         6  GAP
+
+Coverage of the top 25 skills, weighted by demand: 0%
+Biggest gaps to close first: cost benefit analysis, technical documentation, project planning, troubleshooting, feasibility studies
+
+Your skills in this role (all postings analyzed, any level):
+    sql                                       2 postings (2%)
+    git                                       2 postings (2%)
+    python                                    1 postings (1%)

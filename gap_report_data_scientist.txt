@@ -1,0 +1,39 @@
+SKILLS GAP REPORT  role: data scientist, title contains data
+Postings analyzed: 21   Skill type: technical   Minimum postings per skill: 2
+Your skills recognized: 3 of 3 typed
+
+  #  Skill                                  Postings  Share  Required  Status
+------------------------------------------------------------------------------
+  1  machine learning                             12    57%        12  GAP
+  2  data visualization                           11    52%        11  GAP
+  3  data science                                 10    48%        10  GAP
+  4  sql                                           8    38%         8  have
+  5  python                                        7    33%         7  have
+  6  statistical analysis                          7    33%         7  GAP
+  7  artificial intelligence                       6    29%         6  GAP
+  8  data engineering                              6    29%         6  GAP
+  9  r                                             6    29%         6  GAP
+ 10  data analysis                                 5    24%         5  GAP
+ 11  data governance                               5    24%         5  GAP
+ 12  data integration                              4    19%         4  GAP
+ 13  data management                               4    19%         4  GAP
+ 14  predictive modeling                           4    19%         4  GAP
+ 15  statistical methods                           4    19%         4  GAP
+ 16  data preparation                              3    14%         3  GAP
+ 17  data quality                                  3    14%         3  GAP
+ 18  data transformation                           3    14%         3  GAP
+ 19  data validation                               3    14%         3  GAP
+ 20  mathematics                                   3    14%         3  GAP
+ 21  research                                      3    14%         3  GAP
+ 22  tableau                                       3    14%         3  GAP
+ 23  agile                                         2    10%         2  GAP
+ 24  amazon redshift                               2    10%         2  GAP
+ 25  athlete management systems                    2    10%         2  GAP
+
+Coverage of the top 25 skills, weighted by demand: 12%
+Biggest gaps to close first: machine learning, data visualization, data science, statistical analysis, artificial intelligence
+
+Your skills in this role (all postings analyzed, any level):
+    sql                                       8 postings (38%)
+    python                                    7 postings (33%)
+    git                                       1 postings (5%)

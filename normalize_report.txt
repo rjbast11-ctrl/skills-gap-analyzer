@@ -1,0 +1,115 @@
+FUZZY MERGES (spelling -> kept name)
+access controls -> access control
+accounts management -> account management
+analysis of alternatives -> analyses of alternatives
+analytic frameworks -> analytical frameworks
+analytic modeling -> analytical modeling
+analytical tool development -> analytics tool development
+ascp or amt categorical/specialist certification -> ascp or amt categorical or specialist certification
+automated budgetary systems -> automated budget systems
+biological science -> biological sciences
+briefing -> briefings
+briefing presentations -> briefing presentation
+certified information systems auditor (cisa) -> certified information system auditor (cisa)
+certified information systems security professional (cissp) -> certified information system security professional (cissp)
+code reviews -> code review
+compliance reviews -> compliance review
+contract compliance -> contractor compliance
+contract performance evaluation -> contractor performance evaluation
+contract performance monitoring -> contractor performance monitoring
+contracting officer's representative -> contracting officer representative
+contractor oversight -> contract oversight
+cross organization coordination -> cross organizational coordination
+cyber security -> cybersecurity
+data communication -> data communications
+data lifecycle management -> data life cycle management
+design reviews -> design review
+executive briefing -> executive briefings
+federal acquisition certification for program and project managers level ii -> federal acquisition certification for program and project managers level i
+formal presentations -> oral presentations
+fund allocation -> funds allocation
+generalist certification as mt (ascp bor or amt) -> generalist certification as mls (ascp boc or amt)
+generalist mt certification (ascp bor or amt) -> generalist mls certification (ascp boc or amt)
+health care team collaboration -> healthcare team collaboration
+health care team communication -> healthcare team communication
+healthcare delivery systems -> health care delivery systems
+help desk support -> helpdesk support
+information assurance management level ii -> information assurance management level iii
+information assurance management level iii (iam iii) -> information assurance management level ii (iam ii)
+information system security -> information systems security
+infrastructure management -> it infrastructure management
+inspection -> inspections
+intelligence support operations -> intelligence support to operations
+investigation -> investigations
+it acquisitions -> it acquisition
+it cybersecurity policy development -> cybersecurity policy development
+it management information systems -> management information systems
+it system administration -> it systems administration
+it system lifecycle management -> it systems life cycle management
+job aids development -> job aid development
+laboratory computer system -> laboratory computer systems
+laboratory information systems -> laboratory information system
+large data set analysis -> large dataset analysis
+life cycle cost analysis -> lifecycle cost analysis
+lifecycle management -> life cycle management
+literature review -> literature reviews
+management control -> management controls
+mt generalist certification -> mls generalist certification
+mt generalist certification (ascp bor or amt) -> mls generalist certification (ascp boc or amt)
+multimeters -> multi meters
+multitasking -> multi tasking
+oracle database -> oracle databases
+oral presentation -> oral presentations
+powerapps -> power apps
+presentation -> presentations
+program assessments -> program assessment
+programming languages -> programming language
+quality assurance program -> quality assurance programs
+record keeping -> recordkeeping
+risk management frameworks -> risk management framework
+security assessment -> security assessments
+solutions architecture -> solution architecture
+system analysis -> systems analysis
+system architecture -> systems architecture
+system engineering -> systems engineering
+system evaluation -> systems evaluation
+system installations -> system installation
+system integration -> systems integration
+systems administration -> system administration
+systems configuration -> system configuration
+systems documentation -> system documentation
+systems implementation -> system implementation
+systems of records notices -> system of records notices
+systems testing and evaluation -> system testing and evaluation
+systems troubleshooting -> system troubleshooting
+technical assessment -> technical assessments
+technical review -> technical reviews
+weapons systems -> weapon systems
+work breakdown structure -> work breakdown structures
+year end closeout -> year end close out
+
+HAND ALIASES USED
+sdlc -> software development life cycle
+software development lifecycle -> software development life cycle
+agile development -> agile
+agile methodologies -> agile
+agile/scrum -> agile
+scaled agile practices -> agile
+scaled agile -> agile
+agile project management -> agile
+agile environment -> agile
+disciplined agile development -> agile
+ci/cd pipelines -> ci/cd
+mssql -> sql server
+advanced sql -> sql
+oral and written communication -> ['oral communication', 'written communication']
+written and oral communication -> ['oral communication', 'written communication']
+written and verbal communication -> ['oral communication', 'written communication']
+verbal communication -> oral communication
+communication skills -> communication
+cost/benefit analysis -> cost benefit analysis
+stakeholder collaboration -> stakeholder engagement
+stakeholder coordination -> stakeholder engagement
+data analytics -> data analysis
+report development -> report preparation
+report writing -> report preparation
